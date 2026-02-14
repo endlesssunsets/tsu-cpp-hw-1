@@ -1,0 +1,1 @@
+g++ triangle.cpp main.cpp -o triangle
